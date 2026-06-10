@@ -189,6 +189,13 @@ The application successfully demonstrates:
 * MongoDB Integration
 
 ---
+## Deployment Links
+
+GitHub Repository:
+https://github.com/Jahnavi630-lang/e-commerce-app
+
+Render Deployment:
+https://e-commerce-app-qb8q.onrender.com
 
 ## Developed By:
 Gedela Jahnavi
